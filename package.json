@@ -78,7 +78,7 @@
     "syncpack": "^14.0.0-alpha.27",
     "trpc-to-openapi": "2.4.0",
     "turbo": "^1.13.4",
-    "vite": "^7.2.4",
+    "vite": "^7.3.2",
     "vite-plugin-static-copy": "^3.1.4",
     "zod-openapi": "^4.2.4",
     "zod-prisma-types": "3.3.5"
